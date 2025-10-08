@@ -1999,3 +1999,5 @@ Rishabh Pandey
 - [Chiranjibi Neupane] (https://github.com/Zorax-X4)
 - [Sankeerth Patnaikuni] (https://github.com/sankeerth125)
 - [Joe McCarty] (https://github.com/McCarty-Joe)
+- [Saad Beg](https://github.com/BegSaad)
+
